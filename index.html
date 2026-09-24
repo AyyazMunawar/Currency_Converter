@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <h2>Currency Converter</h2>
+        <form>
+            <p> Enter Amount</p>
+            <div class="amount">
+                <input value="1" type="number" id="amount" placeholder="Enter Amount" min="0" step="any">
+                <small class="input-hint">Enter a positive number.</small>
+            </div>
+            <div class="dropdown">
+                <div class="from">
+                    <p>From</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="US flag">
+                        <select name="from">
+                          
+                        </select>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                <div class="to">
+                    <p>To</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/PK/flat/64.png" alt="PK flag">
+                        <select name="to">
+                            
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="msg">Select currencies and get a live rate.</div>
+            <button type="submit">Get Exchange Rate</button>
+        </form>
+    </div>
+    <footer class="site-footer" aria-label="Site footer">
+        <p>Made by Ayyaz <span class="footer-heart" aria-hidden="true">&hearts;</span></p>
+    </footer>
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
